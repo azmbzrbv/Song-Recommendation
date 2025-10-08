@@ -1,0 +1,32 @@
+# IPython files
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Jupyter Notebook checkpoints
+__pycache__/
+*.py[cod]
+
+# Data files (if you want to ignore the entire Data folder)
+Data/
+
+# Streamlit secrets
+**/.streamlit/secrets.toml
+
+# Environment variables
+.env
+.env.local
+
+# Python
+*.pyc
+__pycache__/
+.python-version
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
